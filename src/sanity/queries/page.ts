@@ -1,0 +1,7 @@
+export {
+  HOME_PAGE_QUERY,
+  PAGE_BY_SLUG_QUERY,
+  PAGE_SLUGS_QUERY,
+  SETTINGS_QUERY,
+} from "./settings";
+export { POSTS_INDEX_QUERY, POST_BY_SLUG_QUERY, POST_SLUGS_QUERY } from "./posts";
